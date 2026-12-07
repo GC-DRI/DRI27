@@ -1,6 +1,6 @@
 # DHRI Curriculum Workshops
 
-This is the curriculum for the 2027 Graduate Center Digital Research Institute (DRI).
+This is the curriculum for the 2027 Graduate Center Digital Research Institute (GC DRI), customized by the instructional staff.
 
 
 This repository hosts a series of interactive workshops developed as part of the Digital Humanities Research Institute (DHRI) curriculum. These workshops are designed to teach digital humanities skills through an engaging learning environment featuring quizzes, interactive code snippets, and guided lessons.
