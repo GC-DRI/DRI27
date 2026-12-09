@@ -1318,7 +1318,7 @@ __1. Structured data can be: (Select all that apply)__
 - a collection of text files.
 </Quiz>
 
-Revisit Lesson <Link page='20' workshop='data-literacies'>Stages of Data: Processed/Transformed</Link> to learn more.
+Revisit Lesson <Link page='21' workshop='data-literacies'>Stages of Data: Processed/Transformed</Link> to learn more.
 
 __2. Descriptive analysis help us summarize a data set. (Select one of the following)__
 
@@ -1327,7 +1327,7 @@ __2. Descriptive analysis help us summarize a data set. (Select one of the follo
 - False
 </Quiz>
 
-Revisit lesson <Link page='29' workshop='data-literacies'>Stages of Data: Analyzed</Link> to learn more.
+Revisit lesson <Link page='31' workshop='data-literacies'>Stages of Data: Analyzed</Link> to learn more.
 
 __3. Measurements are accurate when: (Select one of the following)__
 
@@ -1338,7 +1338,7 @@ __3. Measurements are accurate when: (Select one of the following)__
 - when the same unit of measure is used in all relevant measurements.
 </Quiz>
 
-Revisit Lesson <Link page='25' workshop='data-literacies'>Stages of Data: Cleaned</Link> to learn more.
+Revisit Lesson <Link page='27' workshop='data-literacies'>Stages of Data: Cleaned</Link> to learn more.
 
 __4. Research data can be defined as: (Select all that apply)__
 
@@ -1358,7 +1358,7 @@ __5. The stages of data is a single iteration process, i.e. there is a fixed sta
 - True
 </Quiz>
 
-Revisit Lesson <Link page='15' workshop='data-literacies'>Stages of Data: Raw</Link> to learn more.
+Revisit Lesson <Link page='16' workshop='data-literacies'>Stages of Data: Raw</Link> to learn more.
 
 __6. Tiny data format only allows one value per cell. (Select one of the following)__
 
@@ -1367,7 +1367,7 @@ __6. Tiny data format only allows one value per cell. (Select one of the followi
 - False
 </Quiz>
 
-Revisit Lesson <Link page='21' workshop='data-literacies'>Data Structures: Tidy Data</Link> to learn more.
+Revisit Lesson <Link page='22' workshop='data-literacies'>Data Structures: Tidy Data</Link> to learn more.
 
 <!--### Review your knowledge: 6 questions from the lessons
 
