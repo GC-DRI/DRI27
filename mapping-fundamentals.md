@@ -1,6 +1,6 @@
 ---
-title: 'Pedal to the Pecans'
-cover title: 'Pedal to the Pecans'
+title: 'QGIS'
+cover title: 'QGIS'
 description: 'Learn QGIS with three vector shapefiles. Map squirrel sightings as points, bike routes as lines, and MapPLUTO tax lots as polygons. Combine them in a map of southwest Central Park and export it as a PDF.'
 learning objectives:
     - Navigate the QGIS map canvas and manage layers.
@@ -18,7 +18,7 @@ additional readings:
 ---
 # Welcome to QGIS
 
-In this workshop, you’ll learn to use QGIS by mapping Columbus Circle and the southwest corner of Central Park. You’ll work with **vector data**, which uses shapes to represent features on a map. Each shapefile in the workshop stores one type of geometry.
+In the *Pedal to the Pecans* activity, you’ll learn to use QGIS by mapping Columbus Circle and the southwest corner of Central Park. You’ll work with **vector data**, which uses shapes to represent features on a map. Each shapefile in the workshop stores one type of geometry.
 
 | Geometry | Workshop layer | What it shows |
 | --- | --- | --- |
