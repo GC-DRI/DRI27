@@ -2,6 +2,12 @@
 title: 'QGIS'
 cover title: 'QGIS'
 description: 'Learn QGIS with three vector shapefiles. Map squirrel sightings as points, bike routes as lines, and MapPLUTO tax lots as polygons. Combine them in a map of southwest Central Park and export it as a PDF.'
+authors:
+    - 'Shokran Rahiminezhad'
+instructors:
+    - 'Shokran Rahiminezhad'
+estimated time:
+    - '90 minutes'
 learning objectives:
     - Navigate the QGIS map canvas and manage layers.
     - Recognize point, line, and polygon layers and inspect their attributes.
