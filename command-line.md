@@ -22,7 +22,7 @@ prerequisites:
         description: This workshop does not have any prerequisites. 
         required: true
 instructors:
-    - 'Silvia Rivera Alfaro'
+    - 'Zhilang Liu'
     
 authors:
     - 'Silvia Rivera Alfaro'

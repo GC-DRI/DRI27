@@ -16,7 +16,7 @@ authors:
     - 'Patrick Smyth'
 
 instructors:
-    - 'Stefano Morello'
+    - 'Peyton Cordero'
 
 editors:
     - 'Ian G. Williams'
