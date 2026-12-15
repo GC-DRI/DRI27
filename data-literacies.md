@@ -90,7 +90,7 @@ Before going further into this lesson, it is important to distinguish between **
 Data are abstract representations of phenomena - they refer to things which they seek to measure
 -->
 
-As Lisette Pangrazio and Julian Sefton-Greene (2020) argue in their paper ['The social utility of 'data literacy''](https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1707223), data literacy is a term that is frequently used in societal discourse and in academic publications, but infrequently defined. Examining multiple, sometimes contradictory meanings can be useful and productive for theorizing what data literacies mean, and how they differ from existing ideas of literacy that are often tied to print-based media. Data literacy involves both ability to skillfully use data and its associated technologies, and the capacity to critically reflect on the data itself.
+As Lucienne Pangrazio and Julian Sefton-Greene (2020) argue in their paper ['The social utility of 'data literacy''](https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1707223), data literacy is a term that is frequently used in societal discourse and in academic publications, but infrequently defined. Examining multiple, sometimes contradictory meanings can be useful and productive for theorizing what data literacies mean, and how they differ from existing ideas of literacy that are often tied to print-based media. Data literacy involves both ability to skillfully use data and its associated technologies, and the capacity to critically reflect on the data itself.
 
 Pangrazio and Sefton-Greene argue that data can be meaningfully understood as text, and also that it has its own distinct dimensions.
 
@@ -615,6 +615,10 @@ The definitions of terms such as "human" and "public" are ambiguous. They are de
 For guidelines and working definitions of "human", "public", and "personhood" see [the 2012 Ethical Decision-Making and Internet Research report by the AoIR Ethics Working Committee](http://aoir.org/reports/ethics2.pdf).
 
 ## Data and Labor
+
+![A collage picturing a chaotic intersection filled with reCAPTCHA items like crosswalks, fire hydrants and traffic lights, representing the unseen labor in data labelling.](/images/data-ethics/AnneFehres%20and%20Luke%20Conroy-AI4MediaHiddenLabour%20of%20Internet%20Browsing-1280x720.jpg)
+
+<span><a href="https://www.annefehres.com/">Anne Fehres and Luke Conroy</a> &amp; <a href="https://www.luke-conroy.com/">AI4Media</a> / <a href="https://betterimagesofai.org/images?artist=AnneFehresandLukeConroy&title=HiddenLabourofInternetBrowsing">Hidden Labour of Internet Browsing</a> / <a href="https://creativecommons.org/licenses/by/4.0/">Licenced by CC-BY 4.0</a></span>
 
 <!--TODO: Significantly revise and update this. Amazon Mechanical Turk shut down so use contemporary examples and highlight more contemopraroy scholarship on data work, such as that by DAIR and DLA -->
 
