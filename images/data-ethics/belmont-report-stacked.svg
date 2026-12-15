@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 900" role="img" aria-labelledby="title description">
+  <title id="title">The Belmont Report: a practical guide to three principles</title>
+  <desc id="description">Three stacked sections explain respect for persons, beneficence, and justice, with the key questions and actions for each.</desc>
+  <rect width="920" height="900" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="62" fill="#172b3a" font-size="31" font-weight="700">The Belmont Report</text>
+    <text x="55" y="96" fill="#425466" font-size="18">A practical guide to ethical research with human subjects</text>
+
+    <line x1="55" y1="145" x2="865" y2="145" stroke="#172b3a" stroke-width="2"/>
+    <text x="55" y="194" fill="#172b3a" font-size="17" font-weight="700">01</text>
+    <text x="110" y="194" fill="#172b3a" font-size="24" font-weight="700">Respect for persons</text>
+    <text x="110" y="231" fill="#425466" font-size="18">Recognize autonomy and protect people whose autonomy is diminished.</text>
+    <text x="110" y="273" fill="#172b3a" font-size="17" font-weight="700">Apply it:</text>
+    <text x="205" y="273" fill="#425466" font-size="18">Seek informed consent; provide additional safeguards.</text>
+
+    <line x1="55" y1="315" x2="865" y2="315" stroke="#b8c2c9" stroke-width="1.5"/>
+    <text x="55" y="368" fill="#172b3a" font-size="17" font-weight="700">02</text>
+    <text x="110" y="368" fill="#172b3a" font-size="24" font-weight="700">Beneficence</text>
+    <text x="110" y="405" fill="#425466" font-size="18">Promote well-being while minimizing possible harm.</text>
+    <text x="110" y="447" fill="#172b3a" font-size="17" font-weight="700">Apply it:</text>
+    <text x="205" y="447" fill="#425466" font-size="18">Do not harm; maximize benefits and minimize harms.</text>
+
+    <line x1="55" y1="489" x2="865" y2="489" stroke="#b8c2c9" stroke-width="1.5"/>
+    <text x="55" y="542" fill="#172b3a" font-size="17" font-weight="700">03</text>
+    <text x="110" y="542" fill="#172b3a" font-size="24" font-weight="700">Justice</text>
+    <text x="110" y="579" fill="#425466" font-size="18">Distribute research benefits and burdens fairly.</text>
+    <text x="110" y="621" fill="#172b3a" font-size="17" font-weight="700">Ask:</text>
+    <text x="165" y="621" fill="#425466" font-size="18">Who receives the benefits, and who bears the burdens?</text>
+    <text x="110" y="658" fill="#172b3a" font-size="17" font-weight="700">Consider:</text>
+    <text x="205" y="658" fill="#425466" font-size="18">Equal share, need, effort, societal contribution, or merit.</text>
+
+    <line x1="55" y1="710" x2="865" y2="710" stroke="#172b3a" stroke-width="2"/>
+    <text x="55" y="760" fill="#172b3a" font-size="18" font-weight="700">Together, these principles guide ethical decisions across a study.</text>
+  </g>
+</svg>

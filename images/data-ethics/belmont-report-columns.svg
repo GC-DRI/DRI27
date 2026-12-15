@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 650" role="img" aria-labelledby="title description">
+  <title id="title">The Belmont Report: three principles</title>
+  <desc id="description">A restrained three-column summary of respect for persons, beneficence, and justice, with practical applications under each principle.</desc>
+  <rect width="1140" height="650" fill="#ffffff"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#202020">
+    <text x="60" y="68" font-size="34" font-weight="700">The Belmont Report</text>
+    <text x="60" y="105" font-size="20" fill="#555555">Three principles for ethical research with human subjects</text>
+  </g>
+  <g stroke="#c8c8c8" stroke-width="1.5">
+    <line x1="390" y1="150" x2="390" y2="590"/>
+    <line x1="750" y1="150" x2="750" y2="590"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#202020">
+    <text x="60" y="190" font-size="24" font-weight="700">01</text>
+    <text x="60" y="230" font-size="25" font-weight="700">Respect for</text>
+    <text x="60" y="262" font-size="25" font-weight="700">persons</text>
+    <line x1="60" y1="285" x2="345" y2="285" stroke="#202020" stroke-width="2"/>
+    <text x="60" y="325" font-size="18" fill="#444444">Recognize autonomy;</text>
+    <text x="60" y="352" font-size="18" fill="#444444">protect those with</text>
+    <text x="60" y="379" font-size="18" fill="#444444">diminished autonomy.</text>
+    <text x="60" y="435" font-size="17" font-weight="700">IN PRACTICE</text>
+    <text x="60" y="470" font-size="18" fill="#444444">• Informed consent</text>
+    <text x="60" y="500" font-size="18" fill="#444444">• Additional safeguards</text>
+
+    <text x="430" y="190" font-size="24" font-weight="700">02</text>
+    <text x="430" y="230" font-size="25" font-weight="700">Beneficence</text>
+    <line x1="430" y1="285" x2="710" y2="285" stroke="#202020" stroke-width="2"/>
+    <text x="430" y="325" font-size="18" fill="#444444">Act to secure well-being</text>
+    <text x="430" y="352" font-size="18" fill="#444444">while reducing the risk</text>
+    <text x="430" y="379" font-size="18" fill="#444444">of harm.</text>
+    <text x="430" y="435" font-size="17" font-weight="700">IN PRACTICE</text>
+    <text x="430" y="470" font-size="18" fill="#444444">• Do not harm</text>
+    <text x="430" y="500" font-size="18" fill="#444444">• Maximize benefits;</text>
+    <text x="448" y="528" font-size="18" fill="#444444">minimize possible harms</text>
+
+    <text x="790" y="190" font-size="24" font-weight="700">03</text>
+    <text x="790" y="230" font-size="25" font-weight="700">Justice</text>
+    <line x1="790" y1="285" x2="1080" y2="285" stroke="#202020" stroke-width="2"/>
+    <text x="790" y="325" font-size="18" fill="#444444">Share research benefits</text>
+    <text x="790" y="352" font-size="18" fill="#444444">and burdens fairly.</text>
+    <text x="790" y="405" font-size="17" font-weight="700">ASK</text>
+    <text x="790" y="438" font-size="18" fill="#444444">Who benefits?</text>
+    <text x="790" y="465" font-size="18" fill="#444444">Who bears the burden?</text>
+    <text x="790" y="515" font-size="17" font-weight="700">DISTRIBUTION</text>
+    <text x="790" y="548" font-size="17" fill="#444444">Equal share, need, effort,</text>
+    <text x="790" y="574" font-size="17" fill="#444444">contribution, or merit</text>
+  </g>
+</svg>

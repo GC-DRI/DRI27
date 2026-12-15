@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" role="img" aria-labelledby="title description">
+  <title id="title">Belmont Report principles, Mermaid-style flowchart</title>
+  <desc id="description">A left-to-right flowchart connects the Belmont Report to respect for persons, beneficence, and justice, then to key applications of each principle.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="1500" height="900" fill="#ffffff"/>
+  <g fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M350 450 C390 450 405 190 460 190"/>
+    <path d="M350 450 H460"/>
+    <path d="M350 450 C390 450 405 710 460 710"/>
+    <path d="M810 190 H900 V127 H1030"/>
+    <path d="M810 190 H900 V267 H1030"/>
+    <path d="M810 450 H900 V407 H1030"/>
+    <path d="M810 450 H900 V547 H1030"/>
+    <path d="M810 710 H900 V687 H1030"/>
+    <path d="M810 710 H900 V827 H1030"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#f8fafc" stroke="#374151" stroke-width="2">
+      <rect x="50" y="385" width="300" height="130" rx="18"/>
+      <rect x="460" y="115" width="350" height="150" rx="18"/>
+      <rect x="460" y="375" width="350" height="150" rx="18"/>
+      <rect x="460" y="635" width="350" height="150" rx="18"/>
+      <rect x="1030" y="70" width="420" height="115" rx="18"/>
+      <rect x="1030" y="210" width="420" height="115" rx="18"/>
+      <rect x="1030" y="350" width="420" height="115" rx="18"/>
+      <rect x="1030" y="490" width="420" height="115" rx="18"/>
+      <rect x="1030" y="630" width="420" height="115" rx="18"/>
+      <rect x="1030" y="770" width="420" height="115" rx="18"/>
+    </g>
+    <g fill="#111827">
+      <text x="200" y="440" font-size="25" font-weight="700">The Belmont Report</text>
+      <text x="200" y="475" font-size="19">Ethical principles for research</text>
+
+      <text x="635" y="175" font-size="24" font-weight="700">Respect for persons</text>
+      <text x="635" y="210" font-size="19">Protect autonomy and dignity</text>
+      <text x="635" y="435" font-size="24" font-weight="700">Beneficence</text>
+      <text x="635" y="470" font-size="19">Promote well-being</text>
+      <text x="635" y="695" font-size="24" font-weight="700">Justice</text>
+      <text x="635" y="730" font-size="19">Distribute benefits and burdens fairly</text>
+
+      <text x="1240" y="118" font-size="21" font-weight="700">Acknowledge autonomy</text>
+      <text x="1240" y="150" font-size="18">Informed consent</text>
+      <text x="1240" y="258" font-size="21" font-weight="700">Protect diminished autonomy</text>
+      <text x="1240" y="290" font-size="18">Additional safeguards</text>
+      <text x="1240" y="418" font-size="21" font-weight="700">Do not harm</text>
+      <text x="1240" y="558" font-size="21" font-weight="700">Maximize benefits</text>
+      <text x="1240" y="584" font-size="18">and minimize possible harms</text>
+      <text x="1240" y="678" font-size="21" font-weight="700">Ask who benefits</text>
+      <text x="1240" y="710" font-size="18">and who bears research burdens</text>
+      <text x="1240" y="818" font-size="21" font-weight="700">Distribute fairly</text>
+      <text x="1240" y="850" font-size="18">By share, need, effort, contribution, or merit</text>
+    </g>
+  </g>
+</svg>

@@ -386,7 +386,7 @@ Born from concerns of the ethical choices made in biomedical and behavioral rese
 The policies and principles stipulated in the [Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html#xbasic) largely inform those of an Institutional Review Board (IRB).  It is important to note that the Belmont Report (1979) was published by The National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research after attention and outrage was brought about harm done to people during unethical research studies, such as the [Tuskegee Syphilis Study (1932-1972)](https://www.cdc.gov/tuskegee/index.html).
 
 
-![Diagram of the Belmont Report's three principles: respect for persons, beneficence, and justice, with their key applications.](/images/data-ethics/belmont-report-principles.svg)
+![Left-to-right flowchart of the Belmont Report's three principles and their key applications.](/images/data-ethics/belmont-report-mermaid-style.svg)
 
 Three core principles of the Belmont report are:
 
