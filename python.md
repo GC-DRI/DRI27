@@ -24,8 +24,8 @@ prerequisites:
         recommended: true
 
 instructors: 
-    - 'Zachary Lloyd'
     - 'Meha Gupta'
+    - 'Sara Feinstein'
 
 authors:
     - 'Kalle Westerling'
