@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title description">
+  <title id="title">Different lenses on research data</title>
+  <desc id="description">Four stakeholder perspectives on what counts as research data, followed by a prompt to define data for a particular project.</desc>
+  <rect width="1000" height="760" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="58" fill="#17324d" font-size="31" font-weight="700">What counts as research data?</text>
+
+    <g fill="#ffffff" stroke="#aab8c2" stroke-width="1.5">
+      <rect x="50" y="135" width="430" height="210" rx="8"/>
+      <rect x="520" y="135" width="430" height="210" rx="8"/>
+      <rect x="50" y="375" width="430" height="210" rx="8"/>
+      <rect x="520" y="375" width="430" height="210" rx="8"/>
+    </g>
+    <g fill="#17324d">
+      <text x="75" y="177" font-size="22" font-weight="700">University research</text>
+      <text x="75" y="225" font-size="17">Evidence for an argument, hypothesis,</text>
+      <text x="75" y="252" font-size="17">or research output.</text>
+
+      <text x="545" y="177" font-size="22" font-weight="700">Government policy</text>
+      <text x="545" y="225" font-size="17">Factual material needed to validate findings.</text>
+      <text x="545" y="252" font-size="16">Some drafts and communications are excluded.</text>
+
+      <text x="75" y="417" font-size="22" font-weight="700">Digital project management</text>
+      <text x="75" y="465" font-size="17">Community-defined: publications, collections,</text>
+      <text x="75" y="492" font-size="17">software, models, and more.</text>
+
+      <text x="545" y="417" font-size="22" font-weight="700">Data science</text>
+      <text x="545" y="465" font-size="17">Find patterns in datasets; measures carry</text>
+      <text x="545" y="492" font-size="17">errors, assumptions, and bias.</text>
+    </g>
+
+    <rect x="50" y="625" width="900" height="86" rx="8" fill="#eef3f6"/>
+    <text x="75" y="677" fill="#17324d" font-size="18" font-weight="700">For this project, what evidence do I need?</text>
+  </g>
+</svg>

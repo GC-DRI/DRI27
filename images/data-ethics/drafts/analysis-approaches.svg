@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-labelledby="title description">
+  <title id="title">Analysis</title>
+  <desc id="description">Descriptive analysis summarizes data, inferential analysis tests population claims, and qualitative analysis interprets meaning. Approaches can be combined.</desc>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#222222">
+    <text x="40" y="58" font-size="27" font-weight="700">Analysis</text>
+    <line x1="40" y1="88" x2="720" y2="88" stroke="#777777" stroke-width="1.5"/>
+
+    <text x="40" y="158" font-size="16" font-weight="700">DESCRIPTIVE</text>
+    <text x="300" y="158" font-size="20">Summarize data</text>
+    <line x1="40" y1="188" x2="720" y2="188" stroke="#c5c5c5" stroke-width="1"/>
+
+    <text x="40" y="248" font-size="16" font-weight="700">INFERENTIAL</text>
+    <text x="300" y="248" font-size="20">Test population claims</text>
+    <line x1="40" y1="278" x2="720" y2="278" stroke="#c5c5c5" stroke-width="1"/>
+
+    <text x="40" y="338" font-size="16" font-weight="700">QUALITATIVE</text>
+    <text x="300" y="338" font-size="20">Interpret meaning</text>
+
+    <text x="40" y="382" font-size="15" fill="#555555">Approaches can be combined.</text>
+  </g>
+</svg>

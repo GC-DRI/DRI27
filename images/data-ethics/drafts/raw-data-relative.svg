@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" role="img" aria-labelledby="title description">
+  <title id="title">Raw data depends on the researcher and the question</title>
+  <desc id="description">Source materials are captured and curated into a dataset. Two researchers can encounter that same dataset differently: one may treat it as raw for a new question, while another sees it as processed from earlier work.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#52616b"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="680" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="58" fill="#17324d" font-size="30" font-weight="700">Is this data “raw”?</text>
+
+    <g fill="none" stroke="#52616b" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M270 220 H370"/>
+      <path d="M630 220 H730"/>
+      <path d="M855 280 V365 H325 V410"/>
+      <path d="M855 365 H775 V410"/>
+    </g>
+    <g>
+      <rect x="50" y="155" width="220" height="130" rx="8" fill="#ffffff" stroke="#82929c" stroke-width="2"/>
+      <rect x="370" y="155" width="260" height="130" rx="8" fill="#eef3f6" stroke="#82929c" stroke-width="2"/>
+      <rect x="730" y="155" width="250" height="130" rx="8" fill="#ffffff" stroke="#82929c" stroke-width="2"/>
+      <rect x="80" y="410" width="490" height="150" rx="8" fill="#f7fafb" stroke="#82929c" stroke-width="2"/>
+      <rect x="610" y="410" width="410" height="150" rx="8" fill="#f7fafb" stroke="#82929c" stroke-width="2"/>
+      <rect x="50" y="600" width="970" height="48" rx="6" fill="#eef3f6"/>
+    </g>
+    <g fill="#17324d" text-anchor="middle">
+      <text x="160" y="205" font-size="20" font-weight="700">Source materials</text>
+      <text x="160" y="240" font-size="16">Interviews, records,</text>
+      <text x="160" y="263" font-size="16">observations</text>
+
+      <text x="500" y="205" font-size="20" font-weight="700">Capture and curation</text>
+      <text x="500" y="240" font-size="16">Select, digitize, describe</text>
+
+      <text x="855" y="205" font-size="20" font-weight="700">Published dataset</text>
+      <text x="855" y="240" font-size="16">Already shaped</text>
+    </g>
+    <g fill="#17324d">
+      <text x="105" y="460" font-size="19" font-weight="700">Researcher A: “raw” for a new question</text>
+      <text x="105" y="500" font-size="16">Filter, inspect, transform</text>
+      <text x="635" y="460" font-size="19" font-weight="700">Researcher B: already processed</text>
+      <text x="635" y="500" font-size="16">Selected, digitized, organized</text>
+    </g>
+    <text x="535" y="630" text-anchor="middle" fill="#17324d" font-size="17" font-weight="700">“Raw” depends on the data’s history and your question.</text>
+  </g>
+</svg>

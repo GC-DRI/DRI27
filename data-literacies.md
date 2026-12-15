@@ -156,6 +156,8 @@ Companies use data to analze products
 
 Broadly, research data can be understood as **materials or information necessary to come to a conclusion** but what these materials and information are depends on your project. Projects of often utilize multiple sources of data, which may be collected by the researchers (primary) or alread existing (secondary). Project audiences may have different assumptions and expectations about what counts as legitimate or credible data.
 
+![Four perspectives on research data: university evidence, government validation material, community-defined project resources, and data-science datasets. What counts as data depends on the project.](/images/data-ethics/drafts/research-data-lenses.svg)
+
 <!--## Being Data
 
 Data exists in different forms and goes through a series of stages. It can be in any of these forms, or types/methods of storing gathered data, at different stages of manipulation by a researcher to take the data from information to conclusion.
@@ -425,6 +427,8 @@ Usually, full IRB review is required when *ALL* of the criteria below are met:
 * Your university or research institution is **engaged** in the research or clinical investigation involving human subjects.
 
 Research proposals involving human subjects must be submitted to IRB; based on their determination they may consider the study __exempt__ or __expedited__.
+
+![IRB review flowchart: assess whether work is research, involves human subjects, and engages the institution. If all apply, submit for an IRB determination; consult the HRPP or IRB if unsure.](/images/data-ethics/drafts/irb-review-criteria.svg)
  
 An IRB is an institutional compliance primarily concerned with following legal and regulatory guidelines; it may not consider other ethical impacts, particulary in areas of emerging technology. As we move forward in this workshop we will consider data and digital project from the standpoint of **ethics beyond compliance**.
 
@@ -498,6 +502,8 @@ Drawing from Markham (2016), we will focus on three levels of impact:
 1. Direct impacts on people
 2. Ramifications of (re)producing categories
 3. Social, political, economic, and environmental effects. 
+
+![Matrix linking impacts on people, categories and representation, and wider social, political, economic, and environmental effects to prompts at collection, processing, analysis, and sharing stages.](/images/data-ethics/drafts/impact-levels-matrix.svg)
 
 Additionally, this workshop will address the range of impact, or the range of accessibility to our work:
 
@@ -583,6 +589,8 @@ There is no one way to go through the stages of data. By its very nature, data w
 "Raw" data is yet to be processed, meaning it has yet to be manipulated by a human or computer. Received or collected data could be in any number of formats, locations, etc. It could be in any of the forms listed in the <Link workshop='data-literacies' page='4'>Forms of Data Section.</Link>. 
 
 But "raw" data is a relative term, inasmuch as when one person finishes processing data and presents it as a finished product, another person may take that product and work on it further, and for them that data is "raw" data. For example, we may consider the [General Social Survey](http://gss.norc.org/) data to be "raw" as it will require us to filter out missing entries and collapse variables or fields before we can run our analysis. A researcher who participated in the creation of this survey may not consider the version on the site as "raw" because the "raw" version is the physical paper copies of the file. As you can see, this consideration of what is "raw" is non-definitive and is dependent on the project you are working on and the narrative you want to tell with the results.
+
+![The same published dataset may be raw to a researcher with a new question and processed to someone aware of its prior selection, digitization, and organization.](/images/data-ethics/drafts/raw-data-relative.svg)
 
 <Info>
 If you are interested in further exploration and discussion of the ethics of "raw" data, please consider reading [Johanna Drucker's article](http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html) which has made useful distinctions between "data" (understood as given) and "capta" (taken or "captured") that also troubles the distinction between "raw" and "processed" data. Rob Kitchin's entries on "cooked data" and "raw data" in [Critical Data Studies: An A To Z Guide Concepts and Methods](https://mural.maynoothuniversity.ie/id/eprint/19283/1/Critical%20Data%20Studies%20Kitchin%20PDF.pdf) is also useful for understanding these distinctions.
@@ -995,6 +1003,8 @@ And many more!
 
 Cleaning data is the work of correcting the errors listed above, and moving towards high quality. This work can be done manually or programmatically.
 
+![Five data-quality dimensions compared: validity, accuracy, completeness, consistency, and uniformity, each with a guiding question and example.](/images/data-ethics/drafts/data-quality-dimensions.svg)
+
 ### Validity
 
 ![Image of a data set with invalid values.](/images/data-ethics/cleaning-validity.png)
@@ -1072,6 +1082,8 @@ In addition, we must also consider __the environmental impacts of our research__
 # Stages of Data: Analyzed
 
 Analysis can take many forms (just like the rest of this stuff!), but many techniques fall within a couple of categories:
+
+![Three approaches to analysis: descriptive summarizes data, inferential tests population claims, and qualitative interprets meaning. Approaches can be combined.](/images/data-ethics/drafts/analysis-approaches.svg)
 
 ### Descriptive Analysis
 

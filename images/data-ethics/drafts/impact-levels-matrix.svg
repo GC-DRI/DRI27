@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title description">
+  <title id="title">Ethical impact questions across the research lifecycle</title>
+  <desc id="description">A matrix connects three levels of impact—direct effects on people, effects of categories and representation, and wider social, political, economic, and environmental effects—with collection, processing, analysis, and sharing.</desc>
+  <rect width="1200" height="860" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="45" y="55" fill="#17324d" font-size="29" font-weight="700">Impact questions across the project</text>
+    <text x="45" y="88" fill="#425466" font-size="17">Revisit these prompts at every stage.</text>
+
+    <rect x="35" y="125" width="1130" height="685" fill="#ffffff" stroke="#8b9aa5" stroke-width="1.5"/>
+    <rect x="35" y="125" width="1130" height="75" fill="#eef2f5"/>
+    <rect x="35" y="200" width="1130" height="200" fill="#ffffff"/>
+    <rect x="35" y="400" width="1130" height="205" fill="#f8fafb"/>
+    <rect x="35" y="605" width="1130" height="205" fill="#ffffff"/>
+    <g stroke="#c3cdd4" stroke-width="1.5">
+      <line x1="295" y1="125" x2="295" y2="810"/>
+      <line x1="512" y1="125" x2="512" y2="810"/>
+      <line x1="729" y1="125" x2="729" y2="810"/>
+      <line x1="946" y1="125" x2="946" y2="810"/>
+      <line x1="35" y1="200" x2="1165" y2="200"/>
+      <line x1="35" y1="400" x2="1165" y2="400"/>
+      <line x1="35" y1="605" x2="1165" y2="605"/>
+    </g>
+    <g fill="#17324d" font-size="16" font-weight="700" text-anchor="middle">
+      <text x="165" y="170">LEVEL OF IMPACT</text>
+      <text x="403" y="158">COLLECTION</text>
+      <text x="403" y="180">AND SOURCES</text>
+      <text x="620" y="158">PROCESSING</text>
+      <text x="620" y="180">AND CATEGORIES</text>
+      <text x="837" y="170">ANALYSIS</text>
+      <text x="1055" y="158">SHARING</text>
+      <text x="1055" y="180">AND USE</text>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="55" y="255" fill="#17324d" font-size="18" font-weight="700">I. Direct effects</text>
+      <text x="55" y="282" fill="#17324d" font-size="18" font-weight="700">on people</text>
+      <text x="315" y="258" fill="#334e68" font-size="15">Who is included?</text>
+      <text x="315" y="285" fill="#334e68" font-size="15">Consent, privacy, labor?</text>
+      <text x="532" y="258" fill="#334e68" font-size="15">Could changes expose</text>
+      <text x="532" y="285" fill="#334e68" font-size="15">people or erase context?</text>
+      <text x="749" y="258" fill="#334e68" font-size="15">Could findings harm</text>
+      <text x="749" y="285" fill="#334e68" font-size="15">people represented?</text>
+      <text x="966" y="258" fill="#334e68" font-size="15">Who can access or</text>
+      <text x="966" y="285" fill="#334e68" font-size="15">reuse the results?</text>
+
+      <text x="55" y="458" fill="#17324d" font-size="18" font-weight="700">II. Categories</text>
+      <text x="55" y="485" fill="#17324d" font-size="18" font-weight="700">and representation</text>
+      <text x="315" y="461" fill="#334e68" font-size="15">Who is missing?</text>
+      <text x="532" y="461" fill="#334e68" font-size="15">Which labels are</text>
+      <text x="532" y="488" fill="#334e68" font-size="15">merged or removed?</text>
+      <text x="749" y="461" fill="#334e68" font-size="15">Who defines “normal”</text>
+      <text x="749" y="488" fill="#334e68" font-size="15">or an outlier?</text>
+      <text x="966" y="461" fill="#334e68" font-size="15">Could categories</text>
+      <text x="966" y="488" fill="#334e68" font-size="15">reinforce stereotypes?</text>
+
+      <text x="55" y="665" fill="#17324d" font-size="18" font-weight="700">III. Wider effects</text>
+      <text x="55" y="692" fill="#17324d" font-size="18" font-weight="700">of research</text>
+      <text x="315" y="668" fill="#334e68" font-size="15">Whose labor and</text>
+      <text x="315" y="695" fill="#334e68" font-size="15">resources are used?</text>
+      <text x="532" y="668" fill="#334e68" font-size="15">What systems or</text>
+      <text x="532" y="695" fill="#334e68" font-size="15">environmental costs?</text>
+      <text x="749" y="668" fill="#334e68" font-size="15">Could findings enable</text>
+      <text x="749" y="695" fill="#334e68" font-size="15">surveillance or profit?</text>
+      <text x="966" y="668" fill="#334e68" font-size="15">What wider effects on</text>
+      <text x="966" y="695" fill="#334e68" font-size="15">policy or communities?</text>
+    </g>
+  </g>
+</svg>

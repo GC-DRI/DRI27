@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1040" role="img" aria-labelledby="title description">
+  <title id="title">A starting point for considering IRB review</title>
+  <desc id="description">Three criteria are considered in sequence: whether the activity is research or clinical investigation, involves human subjects, and engages the institution. If all are yes, submit for institutional review. The IRB determines the review pathway.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 z" fill="#52616b"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="1040" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="58" fill="#17324d" font-size="30" font-weight="700">IRB review: three criteria</text>
+    <text x="55" y="92" fill="#425466" font-size="18">Full review generally requires all three.</text>
+
+    <g fill="none" stroke="#52616b" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M500 208 V260"/>
+      <path d="M500 378 V430"/>
+      <path d="M500 548 V600"/>
+      <path d="M500 718 V775"/>
+      <path d="M315 166 H238"/>
+      <path d="M315 336 H238"/>
+      <path d="M315 506 H238"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="315" y="125" width="370" height="83" rx="10" fill="#f3f6f8" stroke="#52616b" stroke-width="2"/>
+      <text x="500" y="160" text-anchor="middle" fill="#17324d" font-size="20" font-weight="700">Research or clinical investigation?</text>
+      <text x="278" y="143" text-anchor="end" fill="#17324d" font-size="16" font-weight="700">NO</text>
+      <text x="518" y="241" fill="#17324d" font-size="16" font-weight="700">YES</text>
+
+      <rect x="315" y="295" width="370" height="83" rx="10" fill="#f3f6f8" stroke="#52616b" stroke-width="2"/>
+      <text x="500" y="345" text-anchor="middle" fill="#17324d" font-size="20" font-weight="700">Human subjects involved?</text>
+      <text x="278" y="313" text-anchor="end" fill="#17324d" font-size="16" font-weight="700">NO</text>
+      <text x="518" y="411" fill="#17324d" font-size="16" font-weight="700">YES</text>
+
+      <rect x="315" y="465" width="370" height="83" rx="10" fill="#f3f6f8" stroke="#52616b" stroke-width="2"/>
+      <text x="500" y="500" text-anchor="middle" fill="#17324d" font-size="20" font-weight="700">Institution engaged in research?</text>
+      <text x="278" y="483" text-anchor="end" fill="#17324d" font-size="16" font-weight="700">NO</text>
+      <text x="518" y="581" fill="#17324d" font-size="16" font-weight="700">YES</text>
+
+      <rect x="315" y="635" width="370" height="83" rx="10" fill="#eef3f6" stroke="#52616b" stroke-width="2"/>
+      <text x="500" y="683" text-anchor="middle" fill="#17324d" font-size="20" font-weight="700">Submit for IRB determination</text>
+
+      <rect x="55" y="785" width="890" height="112" rx="10" fill="#ffffff" stroke="#52616b" stroke-width="2"/>
+      <text x="500" y="825" text-anchor="middle" fill="#17324d" font-size="20" font-weight="700">The IRB determines the review pathway</text>
+      <text x="500" y="860" text-anchor="middle" fill="#425466" font-size="18">For example: exempt or expedited.</text>
+
+      <rect x="55" y="155" width="175" height="392" rx="10" fill="#fffaf0" stroke="#c7a96b" stroke-width="1.5"/>
+      <text x="142" y="200" text-anchor="middle" fill="#654f25" font-size="17" font-weight="700">NO or unsure?</text>
+      <text x="142" y="252" text-anchor="middle" fill="#654f25" font-size="16">Ask your HRPP / IRB</text>
+      <text x="142" y="278" text-anchor="middle" fill="#654f25" font-size="16">for guidance.</text>
+      <text x="500" y="950" text-anchor="middle" fill="#425466" font-size="16">Check current institutional guidance; the IRB makes the determination.</text>
+    </g>
+  </g>
+</svg>
