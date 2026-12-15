@@ -386,22 +386,7 @@ Born from concerns of the ethical choices made in biomedical and behavioral rese
 The policies and principles stipulated in the [Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html#xbasic) largely inform those of an Institutional Review Board (IRB).  It is important to note that the Belmont Report (1979) was published by The National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research after attention and outrage was brought about harm done to people during unethical research studies, such as the [Tuskegee Syphilis Study (1932-1972)](https://www.cdc.gov/tuskegee/index.html).
 
 
-```mermaid
-flowchart LR
-    B["<b>The Belmont Report</b><br/>Ethical principles for research involving human subjects"]
-
-    B --> R["<b>Respect for persons</b><br/>Protect human dignity and autonomy"]
-    R --> RA["Acknowledge autonomy<br/><i>Informed consent</i>"]
-    R --> RP["Protect diminished autonomy<br/><i>Additional safeguards</i>"]
-
-    B --> BF["<b>Beneficence</b><br/>Promote well-being"]
-    BF --> BFH["Do not harm"]
-    BF --> BFB["Maximize possible benefits<br/>and minimize harms"]
-
-    B --> J["<b>Justice</b><br/>Share benefits and burdens fairly"]
-    J --> JD["Ask: Who receives benefits,<br/>and who bears burdens?"]
-    J --> JF["Use fair distribution<br/><i>equal share, need, effort,<br/>contribution, or merit</i>"]
-```
+![Diagram of the Belmont Report's three principles: respect for persons, beneficence, and justice, with their key applications.](/images/data-ethics/belmont-report-principles.svg)
 
 Three core principles of the Belmont report are:
 

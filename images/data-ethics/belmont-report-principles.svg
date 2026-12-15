@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1010" role="img" aria-labelledby="title description">
+  <title id="title">The Belmont Report's three ethical principles</title>
+  <desc id="description">Respect for persons means acknowledging autonomy and protecting people with diminished autonomy. Beneficence means doing no harm while maximizing benefits and minimizing harms. Justice means distributing research benefits and burdens fairly.</desc>
+
+  <rect width="1000" height="1010" fill="#ffffff"/>
+  <text x="50" y="58" fill="#17324d" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">The Belmont Report</text>
+  <text x="50" y="91" fill="#425466" font-family="Arial, Helvetica, sans-serif" font-size="19">Three principles for the ethical treatment of human subjects in research</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="50" y="125" width="900" height="260" rx="18" fill="#f1f7fc" stroke="#bfd3e4" stroke-width="2"/>
+    <rect x="50" y="125" width="12" height="260" rx="6" fill="#246a9b"/>
+    <circle cx="92" cy="169" r="20" fill="#246a9b"/>
+    <text x="92" y="176" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">1</text>
+    <text x="126" y="176" fill="#17324d" font-size="25" font-weight="700">Respect for persons</text>
+    <text x="82" y="215" fill="#334e68" font-size="18">Respect human dignity and autonomy.</text>
+    <rect x="80" y="238" width="410" height="116" rx="12" fill="#ffffff" stroke="#d4e2ed" stroke-width="2"/>
+    <text x="102" y="274" fill="#17324d" font-size="19" font-weight="700">Acknowledge autonomy</text>
+    <text x="102" y="306" fill="#425466" font-size="17">Support informed, voluntary decisions.</text>
+    <rect x="510" y="238" width="410" height="116" rx="12" fill="#ffffff" stroke="#d4e2ed" stroke-width="2"/>
+    <text x="532" y="274" fill="#17324d" font-size="19" font-weight="700">Protect diminished autonomy</text>
+    <text x="532" y="306" fill="#425466" font-size="17">Provide additional safeguards.</text>
+
+    <rect x="50" y="415" width="900" height="260" rx="18" fill="#f0f8f6" stroke="#bfddd5" stroke-width="2"/>
+    <rect x="50" y="415" width="12" height="260" rx="6" fill="#25806d"/>
+    <circle cx="92" cy="459" r="20" fill="#25806d"/>
+    <text x="92" y="466" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">2</text>
+    <text x="126" y="466" fill="#17324d" font-size="25" font-weight="700">Beneficence</text>
+    <text x="82" y="505" fill="#334e68" font-size="18">Promote well-being and reduce risk of harm.</text>
+    <rect x="80" y="528" width="410" height="116" rx="12" fill="#ffffff" stroke="#cfe4de" stroke-width="2"/>
+    <text x="102" y="574" fill="#17324d" font-size="19" font-weight="700">Do not harm.</text>
+    <rect x="510" y="528" width="410" height="116" rx="12" fill="#ffffff" stroke="#cfe4de" stroke-width="2"/>
+    <text x="532" y="566" fill="#17324d" font-size="19" font-weight="700">Maximize possible benefits</text>
+    <text x="532" y="598" fill="#425466" font-size="17">and minimize possible harms.</text>
+
+    <rect x="50" y="705" width="900" height="260" rx="18" fill="#f7f4fb" stroke="#d8cde8" stroke-width="2"/>
+    <rect x="50" y="705" width="12" height="260" rx="6" fill="#7253a3"/>
+    <circle cx="92" cy="749" r="20" fill="#7253a3"/>
+    <text x="92" y="756" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">3</text>
+    <text x="126" y="756" fill="#17324d" font-size="25" font-weight="700">Justice</text>
+    <text x="82" y="795" fill="#334e68" font-size="18">Distribute the benefits and burdens of research fairly.</text>
+    <rect x="80" y="818" width="410" height="116" rx="12" fill="#ffffff" stroke="#ded5eb" stroke-width="2"/>
+    <text x="102" y="854" fill="#17324d" font-size="18" font-weight="700">Ask who receives benefits</text>
+    <text x="102" y="884" fill="#425466" font-size="17">and who bears research burdens.</text>
+    <rect x="510" y="818" width="410" height="116" rx="12" fill="#ffffff" stroke="#ded5eb" stroke-width="2"/>
+    <text x="532" y="850" fill="#17324d" font-size="18" font-weight="700">Use fair distribution</text>
+    <text x="532" y="880" fill="#425466" font-size="16">Equal share, need, effort, societal</text>
+    <text x="532" y="905" fill="#425466" font-size="16">contribution, or merit.</text>
+  </g>
+</svg>
