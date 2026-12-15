@@ -1,6 +1,6 @@
 ---
-title: 'QGIS'
-cover title: 'QGIS'
+title: 'Introduction to QGIS'
+cover title: 'Introduction to QGIS'
 description: 'Learn QGIS with three vector shapefiles. Map squirrel sightings as points, bike routes as lines, and MapPLUTO tax lots as polygons. Combine them in a map of southwest Central Park and export it as a PDF.'
 authors:
     - 'Shokran Rahiminezhad'
