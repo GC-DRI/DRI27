@@ -386,7 +386,7 @@ Born from concerns of the ethical choices made in biomedical and behavioral rese
 The policies and principles stipulated in the [Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html#xbasic) largely inform those of an Institutional Review Board (IRB).  It is important to note that the Belmont Report (1979) was published by The National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research after attention and outrage was brought about harm done to people during unethical research studies, such as the [Tuskegee Syphilis Study (1932-1972)](https://www.cdc.gov/tuskegee/index.html).
 
 
-![Left-to-right flowchart of the Belmont Report's three principles and their key applications.](/images/data-ethics/belmont-report-mermaid-style.svg)
+![Flowchart of the Belmont Report's principles: respect for persons (autonomy and protection), beneficence (avoid harm and maximize benefits), and justice (fair distribution of benefits and burdens).](/images/data-ethics/belmont-report-mermaid-style.svg)
 
 Three core principles of the Belmont report are:
 
@@ -408,7 +408,9 @@ Three core principles of the Belmont report are:
 >> "Who ought to receive the benefits of research and bear its burdens? This is a question of justice, in the sense of "fairness in distribution" or "what is deserved." An injustice occurs when some benefit to which a person is entitled is denied without good reason or when some burden is imposed unduly... There are several widely accepted formulations of just ways to distribute burdens and benefits... These formulations are (1) to each person an equal share, (2) to each person according to individual need, (3) to each person according to individual effort, (4) to each person according to societal contribution, and (5) to each person according to merit."
 </Secret>
 
-Every university or research institution must, legally, have its own or an affiliated IRB. The IRB is intended to provide oversight, administrative support, and educational training to ensure that research done at that location complies with federal and state regulations, and university or institutional policy.make 1 page
+Every university or research institution must, legally, have its own or an affiliated IRB. The IRB is intended to provide oversight, administrative support, and educational training to ensure that research done at that location complies with federal and state regulations, and university or institutional policy.
+
+<!--TODO: Add info on CUNY IRB, the GC, and faculty -->
 
 <Info>
 In [The History of Human Subjects Research and Rationale for Institutional Review Board Oversight](https://doi.org/10.1002/ncp.10623), Ryan Spellencey and Kristin Busse provide a historical analysis of IRBs and their connection to the Belmont Report.
