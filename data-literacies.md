@@ -34,7 +34,7 @@ editors:
     - 'Lisa Rhody' 
 
 before getting started:
-    - "[Download the workshop dataset](https://raw.githubusercontent.com/DHRI-Curriculum/data-literacies/v2.0/files/moSmall.csv) (required) The dataset, `moSmall.csv`, will be used throughout the challenges in the workshop. To save the file to your local computer, right click on the _Download the workshop dataset_ link and choose `Save Link As...`. Note: It is important to make sure your file is saved as a `.csv` file. Original dataset taken from [The Metropolitan Museum of Art's Creative Commons Zero](https://github.com/metmuseum/openaccess). "
+    - "[Download the workshop dataset](https://raw.githubusercontent.com/DHRI-Curriculum/data-literacies/v2.0/files/moSmall.csv) (required) The dataset, `moSmall.csv`, will be used throughout the challenges in the workshop. To save the file to your local computer, right click on the _Download the workshop dataset_ link and choose `Save Link As...`. Note: It is important to make sure your file is saved as a `.csv` file. Original dataset taken from [The Metropolitan Museum of Art's Creative Commons Zero](https://github.com/metmuseum/openaccess), which is regularly updated by the Museum."
     
 readings:
     - "In [Big? Smart? Clean? Messy? Data in the Humanities](http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/), Christof Schöch discusses what data means in the humanities and the necessity of 'smart big data.'"
@@ -51,6 +51,7 @@ projects:
     - "[DataKind](https://www.datakind.org/) is a global nonprofit organization founded in 2012 emerging from the Data For Good movement, which has at its core values a commitment to humanity, equity, and innovation."
     - "[The Data Justice Lab](https://datajusticelab.org/) 'examines the intricate relationship between datafication and social justice' and produces a range of public scholarship outputs that further questions raised in this workshop about data and the digital."
     - "[The Data Rescue Project](https://www.datarescueproject.org/) emerged in February 2025 to serve as a clearinghouse for preservation projects focused on US government datasets that were identified as at-risk of erasure and tampering."
+    - "[BetaNYC](https://www.beta.nyc/), an NYC-based civic technology organization, provides a range of trainings and resources including civic technology development, open data literacy, and community events. Their [GitHub organization page](https://github.com/betanyc) hosts multiple data projects, many of which are adapting existing open data infrastructures to interface with artificial intellignce (AI) agents. 
 
 ethical considerations:
     - Data and data analysis are [not free from bias](https://medium.com/@angebassa/data-alone-isnt-ground-truth-9e733079dfd4). There is no magic blackbox for which data emerges from and is contextually driven. As we think about the automation process of looking at "big" data, we have to be aware of [the biases that gets reproduced that is "hidden."](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
@@ -89,7 +90,7 @@ Before going further into this lesson, it is important to distinguish between **
 Data are abstract representations of phenomena - they refer to things which they seek to measure
 -->
 
-As Lisette Pangrazio and Julian Sefton-Greene (2020) argue in their paper ['The social utility of 'data literacy''](https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1707223), data literacy is a term that is frequently used in society and in academic publications, but infrequently defined. Examining multiple, sometimes contradictory meanings can be useful and productive for theorizing what data literacies mean, and how they differ from existing ideas of literacy that are often tied to print-based media. Data literacy involves both ability to skillfully use data and its associated technologies, and the capacity to critically reflect on the data itself.
+As Lisette Pangrazio and Julian Sefton-Greene (2020) argue in their paper ['The social utility of 'data literacy''](https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1707223), data literacy is a term that is frequently used in societal discourse and in academic publications, but infrequently defined. Examining multiple, sometimes contradictory meanings can be useful and productive for theorizing what data literacies mean, and how they differ from existing ideas of literacy that are often tied to print-based media. Data literacy involves both ability to skillfully use data and its associated technologies, and the capacity to critically reflect on the data itself.
 
 Pangrazio and Sefton-Greene argue that data can be meaningfully understood as text, and also that it has its own distinct dimensions.
 
@@ -354,6 +355,8 @@ Take a few minutes to explore the project websites. It is advised that you right
 From the image, we can deduce that newspaper articles (digital copies of text) and photographs (digital copies of images) were used to compile this archive. Noticing the highlighted name in the news article, the data may be outputted as searchable text, searchable database, and/or searchable images. The data most likely was retrieved from a database and/or non-digital field notes. This is the [data source page](https://omeka.macalester.edu/humancomputerproject/items/browse) for Human Computers At NASA.
 
 Inspecting the website, we can see more information about the data sources.
+
+<!-- TODO: Replace Listen for the Iraqis in NYC with a new project example, since it is retired-->
 </Secret>
 
 ![Screenshot of the frontmatter of an audio community mapping project called Listen for the Iraqis in NYC!](/images/data-ethics/Listen-for-the-Iraqis-in-NYC.png)
@@ -368,7 +371,7 @@ From the image, we can deduce that audio recordings of participants and a map (g
  
 ### Institutional Review Board (IRB)
 
-<!-->
+<!--
 [The Institutional Review Board (IRB)](https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/institutional-review-boards-irbs-and-protection-human-subjects-clinical-trials) is a body charged with oversight of for ethical research responsibility at your university. IRBs came into existence after the release of the Bellewat that came to pass after outrage about horrific unethical research studies done on people. A prime example of these grotesque studies is the [Tuskegee Syphilis Study (1932-1972)](https://www.cdc.gov/tuskegee/index.html). 
 
 Born from concerns of the ethical choices made in biomedical and behavioral research, IRB compliance is not broadly applicable. This leaves holes in institutional  ethical regulations and requires researches in other fields, such as the social sciences, to find other ethical regulations or devise field specific ethical considers.
@@ -383,7 +386,22 @@ Born from concerns of the ethical choices made in biomedical and behavioral rese
 The policies and principles stipulated in the [Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html#xbasic) largely inform those of an Institutional Review Board (IRB).  It is important to note that the Belmont Report (1979) was published by The National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research after attention and outrage was brought about harm done to people during unethical research studies, such as the [Tuskegee Syphilis Study (1932-1972)](https://www.cdc.gov/tuskegee/index.html).
 
 
-<!-- TODO: Make diagram of Belmont Report principles-->
+```mermaid
+flowchart LR
+    B["<b>The Belmont Report</b><br/>Ethical principles for research involving human subjects"]
+
+    B --> R["<b>Respect for persons</b><br/>Protect human dignity and autonomy"]
+    R --> RA["Acknowledge autonomy<br/><i>Informed consent</i>"]
+    R --> RP["Protect diminished autonomy<br/><i>Additional safeguards</i>"]
+
+    B --> BF["<b>Beneficence</b><br/>Promote well-being"]
+    BF --> BFH["Do not harm"]
+    BF --> BFB["Maximize possible benefits<br/>and minimize harms"]
+
+    B --> J["<b>Justice</b><br/>Share benefits and burdens fairly"]
+    J --> JD["Ask: Who receives benefits,<br/>and who bears burdens?"]
+    J --> JF["Use fair distribution<br/><i>equal share, need, effort,<br/>contribution, or merit</i>"]
+```
 
 Three core principles of the Belmont report are:
 
@@ -1288,11 +1306,11 @@ The difficulty of representing this dataset is how at first glance there's an as
 
 # Data Literacy and Ethics
 
-Throughout the workshop we have been thinking together through some of the potential ethical concerns that might crop up as we proceed with our own projects. Just as we have discussed thus far, we hope that you see that data and ethics is an ongoing process throughout the lifespans of your project(s) and don’t often come with easy answers.
+Throughout the workshop we have been thinking together through some of the potential ethical concerns that might crop up as we proceed with our own projects. Just as we have discussed thus far, we hope that you see that data and ethics is an ongoing process throughout the lifespans of your project(s) - and the questions a situated approach raises don’t often come with easy answers.
 
 ### Additional Exploration
 
-- If you were collecting and/or analyzing data on folx in positions of power, such as looking at the data from [Tweets of Congress'](https://alexlitel.github.io/congresstweets/) project, would that change the way you consider your answers to the previous questions?
+- If you were collecting and/or analyzing data on folx in positions of power, such as looking at the data from [Tweets of Congress'](https://alexlitel.github.io/congresstweets/) project or the [New York City Government - Social Media Archive](https://nyc.gov.archivesocial.com/) , would that change the way you consider your answers to the previous questions?
 - Current [ethical guidelines](https://www.asc.upenn.edu/research/centers/safe-lab/ethics) from SAFE Lab at University of Pennsylvania have decided to alter the text of social media posts to render it unsearchable. Why and when would you consider (or not) altering the collected tweets for publication? 
 
 # Concluding Thoughts
