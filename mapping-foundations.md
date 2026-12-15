@@ -14,7 +14,7 @@ estimated time:
 - 45 mins
 
 instructors: 
-    - 'Parisa Setayesh'
+    - 'Sophie Bala'
 
 authors:
     - 'Anna Schlenz'
