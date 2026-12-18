@@ -71,11 +71,11 @@ additional datasets:
 
 ![A collage of six photos of different cats](/images/data-ethics/Collage-of-Six-Cats.jpg)
 
-In this workshop we will discuss the basics of **research data** in terms of __materials__, __transformation__, and __presentation__. We will also discuss the ethical issues that arise in data collection, cleaning, and representation. Because everyone has a different approach and understanding to data and ethics, this workshop will also include multiple sites for discussions to help us think through what data literacies mean within our projects and broader applications.
+In this workshop we will discuss the basics of **research data** in terms of __materials__, __transformation__, and __presentation__. We will also discuss the ethical issues that arise in data collection, cleaning, and representation. Because everyone has a different approach to and understanding of **data** and **ethics**, this workshop will also include multiple sites for discussions to help us think through what data literacies mean within our projects and broader applications.
 
-We deliberately use the term **data literacies** to emphasize that there are multiple ways to interpret, engagage with, utilize, and critically examine data.
+Here, we deliberately use the term **data literacies** to emphasize that there are multiple ways to interpret, engagage with, utilize, and critically examine data. Just as ethics can be rooted in particular contexts and situations, so can literacies.
 
-To understand what research data is, we first have to explore the meaning of data. Data is foundational to our modern world. We use data to make decisions, represent phenomena, make arguments, and many other actions. Data, as in the definition of measurement - and estimation - of discrete phenomena emerged in the 18th century as part of modern state-building projects. Chris Wiggins and Matthew L. Jones, in their book [__How Data Happened: A History From The Age of Reason to The Age of Algorithms__](https://mitpressbookstore.mit.edu/book/9781324074588), argued that data emerged alongside statistics as forms of states counting and cataloguing their resources. Data has evolved along with science, research, and many forms of knowledge in the contemporary world. In the digital age, data holds significant value and influence as both a set of technologies used to measure and represent things, and as an abstract idea.
+To understand what research data is, we first have to explore the meaning of **data**. Data is foundational to our modern world. We use data to make decisions, represent phenomena, make arguments, and many other actions. Data, as in the definition of measurement - and estimation - of discrete phenomena emerged in the 18th century as part of modern state-building projects. Chris Wiggins and Matthew L. Jones, in their book [__How Data Happened: A History From The Age of Reason to The Age of Algorithms__](https://mitpressbookstore.mit.edu/book/9781324074588), argued that data emerged alongside statistics as forms of states counting and cataloguing their resources. Data has evolved along with science, research, and many forms of knowledge in the contemporary world. In the digital age, data holds significant value and influence as both a set of technologies used to measure and represent things, and as an abstract idea.
 
 The transformation and conversion of aspects of life, including knowledge systems, into data - in the digital sense - is often referred to as [**datafication**](https://policyreview.info/concepts/datafication). In the example of the collage of images of cats above, they are data in that they are digital images of cats that depict and measure them, representing real animals, and also as a collection they are a data set. Researchers might use this data set to answer a range of questions, although the data might have to be inspected, processed, transformed, and visualized beforehand. We will cover more about how data is used in the research process further in this lesson.
 
@@ -83,9 +83,23 @@ The transformation and conversion of aspects of life, including knowledge system
 For more background and historical narrative on the idea and practices of data, watch [this video recording](https://www.youtube.com/watch?v=Lndaz4PPE7k) of Wiggins and Jones giving a talk on their book at Harvard University and explain its origins in an interdisciplinary class they jointly taught that that drew from their backgrounds in statistics, data science, and history.
 </Info>
 
+# Data In Your Fields
+
+<!-- TODO: Insert Image / visual to make this section more engaging-->
+
+Let's take a few minutes to talk about how your fields and disciplines talk about, and use, data. What are some of the practices? The explicit and implicit ways that data is considered?
+
+Let's also talk about how the term 'data' is used in our lives, and in society. What messages do we encounter every day?
+
+# Data In Your Fields: An exercise
+
+![A collage of six photos of different cats](/images/data-ethics/Collage-of-Six-Cats.jpg)
+
+Let's look at these cats. What questions might your fields be seeking to answer, and what forms of data would you seek to collect and analyze to answer these questions?
+
 # Data Literacies vs Digital Literacies
 
-Before going further into this lesson, it is important to distinguish between **digital literacies**, and **data literacies**. While digital literacies means "the ability to use information and communication technologies to find, evaluate, create, and communicate information, requiring both cognitive and technical skills" (see the [American Library Association's digital literacy clearinghouse](https://literacy.ala.org/digital-literacy/) for more information), **digital literacies** refers to multiple capacities to meaningfully interpret, engage with, utilize, and critically examine data. Data can have a very expansive meaning. In our context this often means information and materials stored on and interactive with through computers. 
+In this lesson, it is important to distinguish between **digital literacies**, and **data literacies**. While digital literacies means "the ability to use information and communication technologies to find, evaluate, create, and communicate information, requiring both cognitive and technical skills" (see the [American Library Association's digital literacy clearinghouse](https://literacy.ala.org/digital-literacy/) for more information), **digital literacies** refers to multiple capacities to meaningfully interpret, engage with, utilize, and critically examine data. Data can have a very expansive meaning. In our context this often means information and materials stored on and interactive with through computers. 
 <!-- TODO: finish this section
 Data are abstract representations of phenomena - they refer to things which they seek to measure
 -->
